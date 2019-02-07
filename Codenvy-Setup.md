@@ -4,7 +4,7 @@ The free account is sufficient for doing course homeworks and developing small p
 
 # Codenvy Initial Setup
 
-0. Create and login to a free account on Codenvy and complete the profile (for role select student). (Pro tip: if you don't already have a free account on [GitHub](http://github.com), create that first, since you'll need one anyway, and you can then use your existing GitHub account credentials to login to Codenvy.)
+0. [Create and login to a free account](https://codenvy.io) on Codenvy and complete the profile (for role select student). (Pro tip: if you don't already have a free account on [GitHub](http://github.com), create that first, since you'll need one anyway, and you can then use your existing GitHub account credentials to login to Codenvy.)
 
 0. Click "Create workspace" and use the following options for your new workspace:
     * Workspace name - anything you like
